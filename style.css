@@ -1,0 +1,21 @@
+body{
+background-color: aqua;
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+header{
+background-color: cadetblue;
+align-items: center;
+justify-content: space-between;
+padding: 20px;
+display: flex;
+}
+h1{
+
+}
+input{
+
+}
+button{
+
+}
