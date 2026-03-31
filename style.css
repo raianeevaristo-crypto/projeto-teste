@@ -26,7 +26,7 @@ border-radius: 30px;
 
 main{
     padding: 20px;
-    background-color: aqua;
+    background-color: darkslateblue;
     border-radius: 10px;
 }
 
@@ -37,4 +37,30 @@ section{
     color: cadetblue;
     margin: 20px;
     width: 90vw;
+}
+
+p{width: 400px;
+
+}
+img{ 
+    width: 400px;
+}
+
+section button{
+    background-color: darkblue;
+    color: burlywood;
+    height: 100px;
+    width: 250px;
+    font-size: 30px;
+}
+
+footer{
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    background-color: dodgerblue;
+}
+h2{
+    color: blue;
+    font-size: 30px;
 }
